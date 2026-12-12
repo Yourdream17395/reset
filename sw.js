@@ -1,4 +1,4 @@
-const CACHE='reset-release-1.1.0-build5';
+const CACHE='reset-release-1.2.0-build1';
 const ROOT=new URL('./',self.registration.scope);const HOME=new URL('index.html',ROOT).href;
 const ASSETS=['./index.html','./manifest.json','./icon-192.png','./icon-512.png'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting()})()));
