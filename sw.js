@@ -1,7 +1,7 @@
 /* All release assets are verified before activation. A failed install never touches
    the cache of the active release. External resources are not cached by RESET. */
-const VERSION='1.19.2';
-const HASHES={"index.html":"4f6f2bae788d78054fae29927237af7d63ea91b50892adaa09ac77cbb7ae8357","manifest.json":"d65dc883054a32a6726ddae4efcea272ef22dbbc43cdb93dc2cbbc232091feb7","icon-192.png":"0468fd9007d2001e2493e0153e60e1aff22e4fd6598d76ee6aa7a4e856d7b664","icon-512.png":"3549f07acc7b795456d014af99fab8e1d194d3f4a5d6c2dd8113fd015e799638","assets/mountains.webp":"63039c373e170661b3be9d26e3e30e895fd97867d4a84ef4f5e9efd5fd9c96f2"};
+const VERSION='1.19.3';
+const HASHES={"index.html":"15365cf6bd9c049d5a031a781ee13fb81c76c1a96f70926979677ae042cbb170","manifest.json":"d65dc883054a32a6726ddae4efcea272ef22dbbc43cdb93dc2cbbc232091feb7","icon-192.png":"0468fd9007d2001e2493e0153e60e1aff22e4fd6598d76ee6aa7a4e856d7b664","icon-512.png":"3549f07acc7b795456d014af99fab8e1d194d3f4a5d6c2dd8113fd015e799638","assets/mountains.webp":"63039c373e170661b3be9d26e3e30e895fd97867d4a84ef4f5e9efd5fd9c96f2"};
 const ROOT=new URL('./',self.registration.scope), HOME=new URL('index.html',ROOT).href;
 const PREFIX='reset-scope-'+encodeURIComponent(ROOT.href)+'-release-', CACHE=PREFIX+VERSION+'-build1';
 const ASSETS=new Map(Object.entries(HASHES).map(([name,hash])=>[new URL(name,ROOT).href,hash]));
