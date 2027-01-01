@@ -1,7 +1,7 @@
 /* All release assets are verified before activation. A failed install never touches
    the cache of the active release. External resources are not cached by RESET. */
-const VERSION='1.19.6';
-const HASHES={"index.html":"ed7e83631cbe18ae7676f8e9da258b636112a8a7aa550801f442b0a6040f8bfa","manifest.json":"d65dc883054a32a6726ddae4efcea272ef22dbbc43cdb93dc2cbbc232091feb7","icon-192.png":"0468fd9007d2001e2493e0153e60e1aff22e4fd6598d76ee6aa7a4e856d7b664","icon-512.png":"3549f07acc7b795456d014af99fab8e1d194d3f4a5d6c2dd8113fd015e799638","assets/mountains.webp":"63039c373e170661b3be9d26e3e30e895fd97867d4a84ef4f5e9efd5fd9c96f2"};
+const VERSION='1.19.7';
+const HASHES={"index.html":"fff582735449d1f51a40ce9f853abc4b376fc44ddec4fb94cb88cffc3ec4ddec","manifest.json":"d65dc883054a32a6726ddae4efcea272ef22dbbc43cdb93dc2cbbc232091feb7","icon-192.png":"0468fd9007d2001e2493e0153e60e1aff22e4fd6598d76ee6aa7a4e856d7b664","icon-512.png":"3549f07acc7b795456d014af99fab8e1d194d3f4a5d6c2dd8113fd015e799638","assets/world-city.webp":"bf5a994e6777fb062d3f68298f48aec606988b5d59814a7022405f1013e0fafd","assets/world-ocean.webp":"032ef6ca9bd471383134e3d29dc0d033eaf2540a4327c3372fb9e211391e2368","assets/world-space.webp":"51e9a8ca5e5d55db90d209d5cdbc9a314cb1bf85f923f860e1071d7a944513b5","assets/mountains.webp":"63039c373e170661b3be9d26e3e30e895fd97867d4a84ef4f5e9efd5fd9c96f2","assets/world-abstract.webp":"1fecf6964d1ff4013df61dfe05455a645762bb2a966e8846d810bb6f34eb4b6c","assets/world-forest.webp":"c7702bb6128ced08e3f7173fb4a158c30e788c57583bd40dddbbdef72f0ab8ab"};
 const ROOT=new URL('./',self.registration.scope), HOME=new URL('index.html',ROOT).href;
 const PREFIX='reset-scope-'+encodeURIComponent(ROOT.href)+'-release-', CACHE=PREFIX+VERSION+'-build1';
 const ASSETS=new Map(Object.entries(HASHES).map(([name,hash])=>[new URL(name,ROOT).href,hash]));
